@@ -21,7 +21,7 @@
 ```yaml
 name:     Xz
 motto:    無限進步 / Limitless Progress
-focus:    [Linux, Networking, Proxy Relays, MCP Tooling]
+hobby:    Claude Codex Grok
 contact:  Telegram @fganwan
 ```
 
