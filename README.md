@@ -36,37 +36,6 @@ contact:  Telegram @fganwan
   <img src="https://skillicons.dev/icons?i=python,bash,linux,ubuntu,git,github,vscode&perline=7" alt="Tech stack" />
 </p>
 
-### 🚀 Featured Projects
-
-<p align="center">
-  <a href="https://github.com/XzCool/Xzry">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=XzCool&repo=Xzry&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Xzry" />
-  </a>
-  <a href="https://github.com/XzCool/mcp-doctor">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=XzCool&repo=mcp-doctor&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="MCP Doctor" />
-  </a>
-</p>
-
-| 项目 | 简介 | 技术 |
-| :-- | :-- | :-- |
-| 🛰️ [**Xzry**](https://github.com/XzCool/Xzry) | Linux 上的 HTTP / SOCKS5 TCP 转发管理器，一键创建转发并生成节点链接和二维码 | `Shell` `Python` `systemd` |
-| 🩺 [**MCP Doctor**](https://github.com/XzCool/mcp-doctor) | MCP 服务器健康检查与诊断 CLI，自动扫描 Cursor / Claude Desktop / Windsurf 配置 | `Python` `Rich` `CLI` |
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=XzCool&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=XzCool&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=XzCool&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=XzCool&theme=tokyo-night&hide_border=true&bg_color=0D1117&area=true" width="100%" alt="Activity graph" />
-</p>
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:91EAE4,50:86A8E7,100:7F7FD5&height=120&section=footer" width="100%" />
