@@ -22,7 +22,7 @@
 name:     Xz
 motto:    無限進步 / Limitless Progress
 hobby:    Claude Codex Grok
-love:     moner
+love:     money
 contact:  Telegram @fganwan
 ```
 
