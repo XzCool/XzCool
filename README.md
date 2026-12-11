@@ -26,9 +26,11 @@ love:     money
 contact:  Telegram @fganwan
 ```
 
-- 🛰️ 在做 Linux 上的 HTTP / SOCKS5 转发管理工具 **[Xzry](https://github.com/XzCool/Xzry)**
-- 🩺 在做 MCP 服务器的健康检查 CLI **[MCP Doctor](https://github.com/XzCool/mcp-doctor)**
-- 💬 想聊聊？Telegram 找我 → **[@fganwan](https://t.me/fganwan)**
+> 🤓 一名技术宅，喜欢折腾 Linux、网络和各种好玩的小工具。
+>
+> 🤖 日常离不开 Claude、Codex 和 Grok，AI 是我的最佳搭档。
+>
+> 💰 信条是「無限進步」，顺便多赚点钱。
 
 ### 🛠️ Tech Stack
 
